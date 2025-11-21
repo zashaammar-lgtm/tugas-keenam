@@ -1,0 +1,169 @@
+/* ====== GAYA DASAR ====== */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f6fa;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  text-align: center;
+  padding: 30px 10px 10px;
+}
+
+header h1 {
+  color: #0a3d91;
+  margin-bottom: 5px;
+}
+
+header p {
+  color: #555;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+  flex-wrap: wrap; /* agar menu bisa turun saat layar sempit */
+}
+
+nav a {
+  text-decoration: none;
+  color: #0a3d91;
+  padding: 10px 18px;
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  margin: 0 5px;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+nav a:hover {
+  background-color: #0a3d91;
+  color: #fff;
+}
+
+nav a.active {
+  background-color: #0a3d91;
+  color: #fff;
+}
+
+.container {
+  width: 80%;
+  margin: auto;
+}
+
+.card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.card h3 {
+  color: #0a3d91;
+  margin-top: 0;
+}
+
+.card img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  display: block;
+  margin: 10px auto;
+}
+
+.highlight {
+  color: #0a3d91;
+  font-weight: bold;
+}
+
+/* ====== RESPONSIF DESIGN ====== */
+
+/* 📱 Untuk layar kecil (HP) */
+@media (max-width: 600px) {
+  header {
+    padding: 20px 5px 5px;
+  }
+
+  header h1 {
+    font-size: 1.3rem;
+  }
+
+  header p {
+    font-size: 0.9rem;
+  }
+
+  nav {
+    flex-direction: column;
+    align-items: center;
+    margin: 10px 0;
+  }
+
+  nav a {
+    display: block;
+    width: 80%;
+    text-align: center;
+    margin: 5px 0;
+    font-size: 13px;
+    padding: 8px 0;
+  }
+
+  .container {
+    width: 90%;
+  }
+
+  .card {
+    padding: 15px;
+  }
+
+  .card img {
+    width: 80px;
+    height: 80px;
+  }
+
+  .card h3 {
+    font-size: 1rem;
+  }
+
+  body {
+    font-size: 14px;
+  }
+}
+
+/* 📲 Untuk layar sedang (Tablet) */
+@media (min-width: 601px) and (max-width: 992px) {
+  header h1 {
+    font-size: 1.8rem;
+  }
+
+  nav a {
+    padding: 8px 14px;
+    font-size: 14px;
+  }
+
+  .container {
+    width: 85%;
+  }
+
+  .card {
+    padding: 18px;
+  }
+
+  .card img {
+    width: 90px;
+    height: 90px;
+  }
+}
+
+/* 💻 Untuk layar besar (Laptop/Desktop) */
+@media (min-width: 993px) {
+  .container {
+    width: 75%;
+  }
+
+  nav a {
+    font-size: 15px;
+  }
+}
